@@ -150,6 +150,9 @@ FDC_API_KEY = os.getenv('FDC_API_KEY', 'DEMO_KEY')
 
 AI_RATELIMIT = os.getenv('AI_RATELIMIT', '60/hour')
 AI_ALLOWED_URLS = extract_comma_list('AI_ALLOWED_URLS')
+AI_PDF_MAX_PAGES = int(os.getenv('AI_PDF_MAX_PAGES', 20))
+AI_PDF_MAX_UPLOAD_MB = int(os.getenv('AI_PDF_MAX_UPLOAD_MB', 20))
+AI_PDF_RENDER_SCALE = float(os.getenv('AI_PDF_RENDER_SCALE', 2.5))  # 72*scale DPI => ~180 DPI
 
 SHARING_ABUSE = extract_bool('SHARING_ABUSE', False)
 SHARING_LIMIT = int(os.getenv('SHARING_LIMIT', 0))

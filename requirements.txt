@@ -55,6 +55,7 @@ thefuzz==0.22.1
 stripe==14.0.0
 frappe-client==0.1.0.dev0
 regex==2026.5.9
+pypdfium2==5.12.1
 
 # Development
 pytest== 9.0.3
